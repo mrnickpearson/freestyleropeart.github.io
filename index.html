@@ -1303,14 +1303,12 @@
       <a onclick="navigate('services', 'all')">Services ↓</a>
       <div class="services-dropdown">
         <a onclick="navigate('services','just-ropes')">Just Ropes</a>
-        <a onclick="navigate('services','more-than-ropes')">More Than Ropes</a>
         <a onclick="navigate('services','therapy')">Therapy</a>
         <a onclick="navigate('services','projects')">Projects & Adventures</a>
         <a onclick="navigate('services','events')">Events & Performances</a>
         <a onclick="navigate('services','furniture')">Furniture & Sculptures</a>
       </div>
     </li>
-    <li><a onclick="navigate('pricing')">Pricing</a></li>
     <li><a onclick="navigate('faq')">FAQ</a></li>
     <li><a onclick="navigate('contact')" class="nav-contact-btn">Contact</a></li>
   </ul>
@@ -1326,13 +1324,11 @@
   <a onclick="navigate('services','all'); closeMobileMenu()">Services</a>
   <div class="mobile-menu-sub">
     <a onclick="navigate('services','just-ropes'); closeMobileMenu()">Just Ropes</a>
-    <a onclick="navigate('services','more-than-ropes'); closeMobileMenu()">More Than Ropes</a>
     <a onclick="navigate('services','therapy'); closeMobileMenu()">Therapy</a>
     <a onclick="navigate('services','projects'); closeMobileMenu()">Projects & Adventures</a>
     <a onclick="navigate('services','events'); closeMobileMenu()">Events & Performances</a>
     <a onclick="navigate('services','furniture'); closeMobileMenu()">Furniture & Sculptures</a>
   </div>
-  <a onclick="navigate('pricing'); closeMobileMenu()">Pricing</a>
   <a onclick="navigate('faq'); closeMobileMenu()">FAQ</a>
   <a onclick="navigate('contact'); closeMobileMenu()">Contact</a>
 </div>
@@ -1372,7 +1368,7 @@
       <div class="intro-strip-label">Unique Ties — No Two the Same</div>
     </div>
     <div class="intro-strip-item">
-      <div class="intro-strip-num">6</div>
+      <div class="intro-strip-num">5</div>
       <div class="intro-strip-label">Service Offerings</div>
     </div>
     <div class="intro-strip-item">
@@ -1432,7 +1428,7 @@
   <section>
     <div class="section-header">
       <span class="section-eyebrow">What I Offer</span>
-      <h2 class="section-title">Six ways to <em>experience</em> the rope</h2>
+      <h2 class="section-title">Five ways to <em>experience</em> the rope</h2>
       <div class="section-rule"></div>
     </div>
     <div class="services-preview">
@@ -1441,13 +1437,6 @@
         <div class="service-card-content">
           <div class="service-card-title">Just Rope Art</div>
           <div class="service-card-desc">The Core Experience</div>
-        </div>
-      </div>
-      <div class="service-card" onclick="navigate('services','more-than-ropes')">
-        <img src="https://static.wixstatic.com/media/7c5c84_6c1446e985784f0eb06cea0f465dffb3~mv2.jpeg/v1/fill/w_980,h_644,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20200815_232334-04_50q_50r_wm.jpeg" alt="More Than Ropes" loading="lazy">
-        <div class="service-card-content">
-          <div class="service-card-title">More Than Ropes</div>
-          <div class="service-card-desc">Deeper Exploration</div>
         </div>
       </div>
       <div class="service-card" onclick="navigate('services','therapy')">
@@ -1542,7 +1531,6 @@
   <div class="services-nav">
     <button class="active" onclick="showService('all', this)">Overview</button>
     <button onclick="showService('just-ropes', this)">Just Ropes</button>
-    <button onclick="showService('more-than-ropes', this)">More Than Ropes</button>
     <button onclick="showService('therapy', this)">Therapy</button>
     <button onclick="showService('projects', this)">Projects & Adventures</button>
     <button onclick="showService('events', this)">Events & Performances</button>
@@ -1556,23 +1544,19 @@
         <img src="https://static.wixstatic.com/media/7c5c84_20bd1a64fa134e30a9b49b31406998f6~mv2.jpg/v1/fill/w_929,h_889,al_c,q_85,enc_avif,quality_auto/7c5c84_20bd1a64fa134e30a9b49b31406998f6~mv2.jpg" alt="Just Rope Art" loading="lazy">
         <div class="service-card-content"><div class="service-card-title">Just Rope Art</div><div class="service-card-desc">The Core Experience</div></div>
       </div>
-      <div class="service-card" onclick="showService('more-than-ropes', document.querySelector('.services-nav button:nth-child(3)'))">
-        <img src="https://static.wixstatic.com/media/7c5c84_6c1446e985784f0eb06cea0f465dffb3~mv2.jpeg/v1/fill/w_980,h_644,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20200815_232334-04_50q_50r_wm.jpeg" alt="More Than Ropes" loading="lazy">
-        <div class="service-card-content"><div class="service-card-title">More Than Ropes</div><div class="service-card-desc">Deeper Exploration</div></div>
-      </div>
-      <div class="service-card" onclick="showService('therapy', document.querySelector('.services-nav button:nth-child(4)'))">
+      <div class="service-card" onclick="showService('therapy', document.querySelector('.services-nav button:nth-child(3)'))">
         <img src="https://static.wixstatic.com/media/7c5c84_e788efdd6eb44264802266bf47b5b255~mv2.jpg/v1/fill/w_980,h_980,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/positive_thinking_bricks_50q_50r_wm_edited.jpg" alt="Therapy" loading="lazy">
         <div class="service-card-content"><div class="service-card-title">Therapy</div><div class="service-card-desc">Healing Through Rope</div></div>
       </div>
-      <div class="service-card" onclick="showService('projects', document.querySelector('.services-nav button:nth-child(5)'))">
+      <div class="service-card" onclick="showService('projects', document.querySelector('.services-nav button:nth-child(4)'))">
         <img src="https://static.wixstatic.com/media/7c5c84_f75ac14a06c74e8cb87375fbc32414ee~mv2.jpg/v1/fill/w_705,h_954,al_c,q_85,enc_avif,quality_auto/20210605_152957_resize_crop_compress.jpg" alt="Projects" loading="lazy">
         <div class="service-card-content"><div class="service-card-title">Projects & Adventures</div><div class="service-card-desc">Bespoke Collaborations</div></div>
       </div>
-      <div class="service-card" onclick="showService('events', document.querySelector('.services-nav button:nth-child(6)'))">
+      <div class="service-card" onclick="showService('events', document.querySelector('.services-nav button:nth-child(5)'))">
         <img src="https://static.wixstatic.com/media/7c5c84_1e94541799e3400688b634d10656dabb~mv2.jpg/v1/fill/w_980,h_1192,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20190627_100506_crop_portrait_compress.jpg" alt="Events" loading="lazy">
         <div class="service-card-content"><div class="service-card-title">Events & Performances</div><div class="service-card-desc">Live Rope Art</div></div>
       </div>
-      <div class="service-card" onclick="showService('furniture', document.querySelector('.services-nav button:nth-child(7)'))">
+      <div class="service-card" onclick="showService('furniture', document.querySelector('.services-nav button:nth-child(6)'))">
         <img src="https://static.wixstatic.com/media/7c5c84_228b28510b4b400a879cd8defc56890b~mv2.jpg/v1/fill/w_671,h_1087,al_c,q_85,enc_avif,quality_auto/IMAG5040_resize_crop_compress.jpg" alt="Furniture" loading="lazy">
         <div class="service-card-content"><div class="service-card-title">Furniture & Sculptures</div><div class="service-card-desc">Rope as Object</div></div>
       </div>
@@ -1590,18 +1574,6 @@
     <p>Couples are welcomed — whether you would like to be tied together, or if one of you would prefer to watch, rope art creates an intimate experience together, to embrace and enhance your connection</p>
     <br>
     <button class="btn-primary" onclick="navigate('contact')">Book This Experience</button>
-    <button class="btn-outline" onclick="navigate('pricing')">View Pricing</button>
-  </div>
-
-  <!-- MORE THAN ROPES -->
-  <div id="svc-more-than-ropes" class="service-full">
-    <img class="service-hero-img" src="https://static.wixstatic.com/media/7c5c84_6c1446e985784f0eb06cea0f465dffb3~mv2.jpeg/v1/fill/w_980,h_644,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20200815_232334-04_50q_50r_wm.jpeg" alt="More Than Ropes">
-    <h1>More Than Ropes</h1>
-    <p>A deeper exploration that takes the rope experience further. During a session, I am very open to discussions of the feelings and kinks that are brought to mind, and I encourage you to explore your desires and needs in a safe environment.</p>
-    <p>This said, during an established and agreed session for what will happen, I would prefer that we stick to this to meet expectations. Should anything more be desired, I am very willing to explore this in a follow-on session where we can discuss what you are expecting to experience beforehand and ensure that all the necessary requirements and accessories are available.</p>
-    <p>All sessions are built on consent, communication, and trust. Your boundaries are always respected and celebrated.</p>
-    <br>
-    <button class="btn-primary" onclick="navigate('contact')">Discuss Your Session</button>
   </div>
 
   <!-- THERAPY -->
@@ -1649,120 +1621,6 @@
     <br>
     <button class="btn-primary" onclick="navigate('contact')">Commission a Piece</button>
   </div>
-</div>
-
-<!-- ═══════════════════════════════ PRICING PAGE ═══════════════════════════════ -->
-<div id="page-pricing" class="page" style="padding-top: 8rem;">
-  <div style="padding: 2rem 3rem 3rem; max-width: 800px;">
-    <span class="section-eyebrow">Investment in Your Experience</span>
-    <h1 style="font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 300; margin-bottom: 1rem;">Pricing &amp; Sessions</h1>
-    <div class="section-rule"></div>
-    <p style="margin-top: 1.5rem; color: rgba(245,243,239,0.7); font-size: 0.95rem; line-height: 1.8;">All sessions include a pre-session consultation, all equipment, and my full undivided attention. Sessions take place at my studio in Newbury, your home, or an agreed location. Please read the FAQ and contact me before booking if you have any questions.</p>
-  </div>
-
-  <div class="pricing-section">
-    <div style="padding: 0 3rem;">
-      <span class="section-eyebrow">Private Sessions</span>
-      <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300;">One-to-One Rope Art</h2>
-    </div>
-    <div class="pricing-grid" style="max-width: 1200px; margin: 2rem auto 0;">
-      <div class="price-card">
-        <div class="price-duration">2 Hours</div>
-        <div class="price-name">Introduction Session</div>
-        <div class="price-amount"><span>£</span>500</div>
-        <div class="price-per">Per Session</div>
-        <ul class="price-includes">
-          <li>Pre-session consultation</li>
-          <li>Full freestyle tie</li>
-          <li>Music, lighting & scents</li>
-          <li>Photography available</li>
-        </ul>
-        <button class="btn-primary" onclick="navigate('contact')" style="width: 100%; text-align: center;">Book Now</button>
-      </div>
-      <div class="price-card featured">
-        <div class="price-duration">3 Hours</div>
-        <div class="price-name">Extended Session</div>
-        <div class="price-amount"><span>£</span>750</div>
-        <div class="price-per">Per Session</div>
-        <ul class="price-includes">
-          <li>Everything in Introduction</li>
-          <li>More time to go deeper</li>
-          <li>Multiple ties possible</li>
-          <li>Post-session debrief</li>
-        </ul>
-        <button class="btn-primary" onclick="navigate('contact')" style="width: 100%; text-align: center;">Book Now</button>
-      </div>
-      <div class="price-card">
-        <div class="price-duration">4+ Hours</div>
-        <div class="price-name">Half Day Immersion</div>
-        <div class="price-amount"><span>£</span>1,000</div>
-        <div class="price-per">Per Session</div>
-        <ul class="price-includes">
-          <li>Full immersive experience</li>
-          <li>Multiple styles & ties</li>
-          <li>Perfect for deeper journeys</li>
-          <li>Full photography set</li>
-        </ul>
-        <button class="btn-primary" onclick="navigate('contact')" style="width: 100%; text-align: center;">Book Now</button>
-      </div>
-    </div>
-
-    <div class="pricing-grid" style="max-width: 1200px; margin: 2px auto 0;">
-      <div class="price-card">
-        <div class="price-duration">4 Hours</div>
-        <div class="price-name">Couples or Collaborative Experience</div>
-        <div class="price-amount"><span>£</span>1,000</div>
-        <div class="price-per">Per Session — 2 People</div>
-        <ul class="price-includes">
-          <li>Tied together or one watches</li>
-          <li>Enhances connection</li>
-          <li>Shared journey</li>
-          <li>Full photography</li>
-        </ul>
-        <button class="btn-primary" onclick="navigate('contact')" style="width: 100%; text-align: center;">Book Now</button>
-      </div>
-      <div class="price-card">
-        <div class="price-duration">Price on Application</div>
-        <div class="price-name">Events & Performances</div>
-        <div class="price-poa">POA</div>
-        <div class="price-per">Tailored to Your Event</div>
-        <ul class="price-includes">
-          <li>Private parties & events</li>
-          <li>Club nights & exhibitions</li>
-          <li>Bespoke performance design</li>
-          <li>Travel available</li>
-        </ul>
-        <button class="btn-outline" onclick="navigate('contact')" style="width: 100%; text-align: center; margin-top: 0.5rem;">Enquire</button>
-      </div>
-      <div class="price-card">
-        <div class="price-duration">Price on Application</div>
-        <div class="price-name">Projects, Adventures & Sculptures</div>
-        <div class="price-poa">POA</div>
-        <div class="price-per">Discussed in Consultation</div>
-        <ul class="price-includes">
-          <li>Outdoor shoots & locations</li>
-          <li>Rope furniture & sculpture</li>
-          <li>Collaborative projects</li>
-          <li>Therapy sessions</li>
-        </ul>
-        <button class="btn-outline" onclick="navigate('contact')" style="width: 100%; text-align: center; margin-top: 0.5rem;">Enquire</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- CONSENT SECTION -->
-  <section style="max-width: 860px; margin: 0 auto;">
-    <span class="section-eyebrow">Before We Begin</span>
-    <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; margin-bottom: 2rem;">Consent, Safety & What to Expect</h2>
-    <p style="color: rgba(245,243,239,0.8); line-height: 1.9; margin-bottom: 1.5rem;">Every session begins with a consultation. Your safety, comfort, and agency are non-negotiable. Nothing happens without your express consent, and you are always free to slow down, pause, or stop entirely at any point.</p>
-    <p style="color: rgba(245,243,239,0.8); line-height: 1.9; margin-bottom: 2rem;">Please read the following important information before booking:</p>
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
-      <button onclick="openModal('consent-health')" class="btn-outline" style="text-align: center;">Health & Medications Consent</button>
-      <button onclick="openModal('consent-photos')" class="btn-outline" style="text-align: center;">Photography Policy</button>
-      <button onclick="openModal('consent-safety')" class="btn-outline" style="text-align: center;">Safety Information</button>
-      <button onclick="openModal('consent-session')" class="btn-outline" style="text-align: center;">What to Expect in a Session</button>
-    </div>
-  </section>
 </div>
 
 <!-- ═══════════════════════════════ FAQ PAGE ═══════════════════════════════ -->
@@ -1817,17 +1675,7 @@
 
     <div class="faq-item">
       <button class="faq-question" onclick="toggleFaq(this)">
-        Q5 — Rope and more — the kinkier side
-        <span class="faq-icon">+</span>
-      </button>
-      <div class="faq-answer">
-        <div class="faq-answer-inner">During a session, I am very open to discussions of the feelings and kinks that are brought to mind, and I encourage you to explore your desires and needs in a safe environment. This said, during an established and agreed session for what will happen, I would prefer that we stick to this to meet expectations, should anything more be desired, I am very willing to explore this in a follow on session where we can discuss what you are expecting to experience before hand and ensure that all the necessary requirements and accessories are available.</div>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question" onclick="toggleFaq(this)">
-        Q6 — Photos: can these be taken during a session, and how would that happen?
+        Q5 — Photos: can these be taken during a session, and how would that happen?
         <span class="faq-icon">+</span>
       </button>
       <div class="faq-answer">
@@ -1837,7 +1685,7 @@
 
     <div class="faq-item">
       <button class="faq-question" onclick="toggleFaq(this)">
-        Q7 — How did you learn Rope Art?
+        Q6 — How did you learn Rope Art?
         <span class="faq-icon">+</span>
       </button>
       <div class="faq-answer">
@@ -1847,7 +1695,7 @@
 
     <div class="faq-item">
       <button class="faq-question" onclick="toggleFaq(this)">
-        Q8 — Safety
+        Q7 — Safety
         <span class="faq-icon">+</span>
       </button>
       <div class="faq-answer">
@@ -1865,26 +1713,9 @@
       <h1>Let's create<br><em style="font-style: italic; color: var(--rope-amber);">something</em><br>together.</h1>
 
       <div class="contact-detail">
-        <div class="contact-label">Phone</div>
-        <div class="contact-value"><a href="tel:+447733323547">+44 7733 323 547</a></div>
-      </div>
-      <div class="contact-detail">
         <div class="contact-label">Email</div>
         <div class="contact-value"><a href="mailto:FreestyleRopeArt@Gmail.Com">FreestyleRopeArt@Gmail.Com</a></div>
       </div>
-      <div class="contact-detail">
-        <div class="contact-label">Location</div>
-        <div class="contact-value">Newbury, West Berkshire<br>England, RG14, UK</div>
-      </div>
-      <div class="contact-detail">
-        <div class="contact-label">Follow the Work</div>
-        <div class="contact-value">
-          <a href="https://www.facebook.com/MrNickPearson" target="_blank" rel="noopener">Facebook</a>
-          &nbsp;·&nbsp;
-          <a href="https://www.instagram.com/freestyleropeart/" target="_blank" rel="noopener">Instagram</a>
-        </div>
-      </div>
-
       <div class="consent-notice">
         <h4>Before You Book</h4>
         <p>All sessions begin with a no-obligation consultation. Please have a read of the FAQ and feel free to ask anything. Your privacy, safety and comfort are always the first priority.</p>
@@ -1930,18 +1761,10 @@
         </div>
 
         <div class="form-group">
-          <label for="fra-phone">Phone Number</label>
-          <input type="tel" id="fra-phone" name="phone"
-                 placeholder="+44..."
-                 data-fs-field>
-        </div>
-
-        <div class="form-group">
           <label for="fra-service">Interested In</label>
           <select id="fra-service" name="service" data-fs-field>
             <option value="">Select a service...</option>
             <option>Just Rope Art</option>
-            <option>More Than Ropes</option>
             <option>Therapy</option>
             <option>Couples / Collaborative</option>
             <option>Events &amp; Performances</option>
@@ -1996,7 +1819,6 @@
         <li><a onclick="navigate('home')">Home</a></li>
         <li><a onclick="navigate('about')">About</a></li>
         <li><a onclick="navigate('services','all')">Services</a></li>
-        <li><a onclick="navigate('pricing')">Pricing</a></li>
         <li><a onclick="navigate('faq')">FAQ</a></li>
         <li><a onclick="navigate('contact')">Contact</a></li>
       </ul>
@@ -2005,7 +1827,6 @@
       <h4>Services</h4>
       <ul>
         <li><a onclick="navigate('services','just-ropes')">Just Rope Art</a></li>
-        <li><a onclick="navigate('services','more-than-ropes')">More Than Ropes</a></li>
         <li><a onclick="navigate('services','therapy')">Therapy</a></li>
         <li><a onclick="navigate('services','projects')">Projects & Adventures</a></li>
         <li><a onclick="navigate('services','events')">Events & Performances</a></li>
@@ -2015,11 +1836,7 @@
     <div class="footer-col">
       <h4>Contact</h4>
       <ul>
-        <li><a href="tel:+447733323547">+44 7733 323 547</a></li>
         <li><a href="mailto:FreestyleRopeArt@Gmail.Com">FreestyleRopeArt@Gmail.Com</a></li>
-        <li><a>Newbury, West Berks, UK</a></li>
-        <li><a href="https://www.facebook.com/MrNickPearson" target="_blank" rel="noopener">Facebook</a></li>
-        <li><a href="https://www.instagram.com/freestyleropeart/" target="_blank" rel="noopener">Instagram</a></li>
       </ul>
     </div>
   </div>
@@ -2043,7 +1860,7 @@
 
 <script>
   // ─── NAVIGATION ───
-  const pages = ['home','about','services','pricing','faq','contact'];
+  const pages = ['home','about','services','faq','contact'];
 
   function navigate(page, sub) {
     pages.forEach(p => {
@@ -2074,8 +1891,8 @@
       btn.classList.add('active');
     } else {
       const map = {
-        'all': 0, 'just-ropes': 1, 'more-than-ropes': 2,
-        'therapy': 3, 'projects': 4, 'events': 5, 'furniture': 6
+        'all': 0, 'just-ropes': 1,
+        'therapy': 2, 'projects': 3, 'events': 4, 'furniture': 5
       };
       const btns = document.querySelectorAll('.services-nav button');
       if (btns[map[id] || 0]) btns[map[id] || 0].classList.add('active');
