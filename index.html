@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Freestyle Rope Art — Nick Pearson | Art · Touch · Connection · Intimacy</title>
+<title>Freestyle Rope Art | Nicholas Pearson | Art · Touch · Connection</title>
+<!-- Keep the site out of search engines (agreed 13 Nov 2026) -->
+<meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=Raleway:wght@200;300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -191,9 +193,9 @@
   .hero-bg {
     position: absolute;
     inset: 0;
-    background-image: url('https://static.wixstatic.com/media/e836d2_b361996302be455a918da2ed87e68790~mv2.jpg/v1/fill/w_1400,h_934,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0004%20(Large).JPG');
+    background-image: url('images/rope-hero.jpg'); /* cropped copy, face removed (18 Dec 2026) */
     background-size: cover;
-    background-position: center 30%;
+    background-position: center center;
     filter: grayscale(60%);
     transform: scale(1.05);
     transition: transform 8s ease;
@@ -366,6 +368,37 @@
     color: var(--text-muted);
   }
 
+  /* ─── YEARS BLOCK (replaced the 4 stats tiles, 18 Dec 2026) ─── */
+  .years-block {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    border-top: 1px solid var(--grey-mid);
+    border-bottom: 1px solid var(--grey-mid);
+  }
+  .years-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    color: var(--rope-amber);
+    font-weight: 300;
+    line-height: 1;
+    margin-bottom: 1.2rem;
+    letter-spacing: 0.1em;
+  }
+  .years-line {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: #b5b0a8;
+    line-height: 1.6;
+    margin: 0.5rem 0;
+  }
+  /* ─── CTA STRAPLINES (three centred lines) ─── */
+  .cta-lines div {
+    font-size: 0.8rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    margin: 0.6rem 0;
+  }
+
   /* ─── SECTION STYLES ─── */
   section {
     padding: 6rem 3rem;
@@ -536,9 +569,9 @@
   .about-hero-bg {
     position: absolute;
     inset: 0;
-    background-image: url('https://static.wixstatic.com/media/e836d2_939ff8870821440c9ec92f7a86624d27~mv2.jpeg/v1/fill/w_1400,h_1866,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_20190427_233633-01%20(Large).jpeg');
+    background-image: url('images/rope-hero.jpg'); /* same rope photo as the home hero */
     background-size: cover;
-    background-position: center 20%;
+    background-position: center 60%;
     filter: grayscale(50%);
   }
 
@@ -1294,7 +1327,7 @@
 <nav id="mainNav">
   <div class="nav-logo" onclick="navigate('home')">
     FREESTYLE ROPE ART
-    <span>Nick Pearson · Est. 2007</span>
+    <span>Nicholas Pearson · Est. 2007</span>
   </div>
   <ul class="nav-links">
     <li><a onclick="navigate('home')">Home</a></li>
@@ -1303,9 +1336,7 @@
       <a onclick="navigate('services', 'all')">Services ↓</a>
       <div class="services-dropdown">
         <a onclick="navigate('services','just-ropes')">Just Ropes</a>
-        <a onclick="navigate('services','therapy')">Therapy</a>
         <a onclick="navigate('services','projects')">Projects & Adventures</a>
-        <a onclick="navigate('services','events')">Events & Performances</a>
         <a onclick="navigate('services','furniture')">Furniture & Sculptures</a>
       </div>
     </li>
@@ -1324,9 +1355,7 @@
   <a onclick="navigate('services','all'); closeMobileMenu()">Services</a>
   <div class="mobile-menu-sub">
     <a onclick="navigate('services','just-ropes'); closeMobileMenu()">Just Ropes</a>
-    <a onclick="navigate('services','therapy'); closeMobileMenu()">Therapy</a>
     <a onclick="navigate('services','projects'); closeMobileMenu()">Projects & Adventures</a>
-    <a onclick="navigate('services','events'); closeMobileMenu()">Events & Performances</a>
     <a onclick="navigate('services','furniture'); closeMobileMenu()">Furniture & Sculptures</a>
   </div>
   <a onclick="navigate('faq'); closeMobileMenu()">FAQ</a>
@@ -1349,77 +1378,35 @@
       </h1>
       <div class="hero-tagline">
         Freestyle Rope Art
-        <span>Intimacy · Presence · Transformation</span>
+        <span>Presence · Calm · Transformation</span>
       </div>
       <button class="btn-primary" onclick="navigate('about')">Discover More</button>
-      <button class="btn-outline" onclick="navigate('contact')">Book a Session</button>
     </div>
     <div class="hero-scroll">Scroll</div>
   </div>
 
-  <!-- STATS STRIP -->
-  <div class="intro-strip">
-    <div class="intro-strip-item">
-      <div class="intro-strip-num">17+</div>
-      <div class="intro-strip-label">Years of Practice</div>
-    </div>
-    <div class="intro-strip-item">
-      <div class="intro-strip-num">∞</div>
-      <div class="intro-strip-label">Unique Ties — No Two the Same</div>
-    </div>
-    <div class="intro-strip-item">
-      <div class="intro-strip-num">5</div>
-      <div class="intro-strip-label">Service Offerings</div>
-    </div>
-    <div class="intro-strip-item">
-      <div class="intro-strip-num">100%</div>
-      <div class="intro-strip-label">Freestyle · Never Repeated</div>
-    </div>
+  <!-- YEARS BLOCK: the number counts up by itself every May (script at the bottom) -->
+  <div class="years-block">
+    <div class="years-num"><span class="years-since-2007">19</span>+ YEARS</div>
+    <div class="years-line">..how PRIVATE or PUBLIC</div>
+    <div class="years-line">..for EXPERIENCES, EVENTS, PERFORMANCES,</div>
+    <div class="years-line">..on HUMANS, SCULPTURES, BUILDINGS &amp; NATURE</div>
+    <div class="years-line">..at MY STUDIO or SPECIFIC LOCATION</div>
+    <div class="years-line">..in ENGLAND or ANYWHERE IN THE WORLD</div>
   </div>
 
   <!-- NICK INTRO -->
   <section style="background: var(--black);">
-    <div class="nick-intro">
-      <div class="nick-photo">
-        <img src="https://static.wixstatic.com/media/e836d2_0f7750b07ad94cc28ad7103a4ed3d060~mv2.jpg/v1/fill/w_980,h_1470,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0023%20(Large)_JPG.jpg"
-          alt="Nick Pearson — Freestyle Rope Art" loading="lazy">
-      </div>
+    <div class="nick-intro" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
       <div class="nick-text">
-        <span class="section-eyebrow">Hi, I'm Nick</span>
-        <h2 class="section-title">Painting with ropes<br><em>since mid 2007</em></h2>
+        <span class="section-eyebrow">Hi, I'm Nicholas</span>
+        <h2 class="section-title">Painting with ropes<br><em>since May 2007</em></h2>
         <div class="section-rule"></div>
         <br>
-        <p>My practice focuses on connection: ropes are my vehicle to connect our energy using sensual touch, which are the medium to communicate at a deeper more meaningful level.</p>
-        <p>My sessions aim to accompany you into a meditative state of calmness. With every brush of rope on your skin, with every touch, word and movement, I guide you into a deeper state of calmness, where your heart rate slows and you can feel fully safe and at peace.</p>
-        <p>Ultimately, I want you to get to a point where you don't feel anything at all and you find yourself in a permanent suspension between life's problems and deep meditation.</p>
+        <p>My practice is about connection. Rope is the medium I use to communicate through touch, at a deeper and more meaningful level.</p>
+        <p>Each session aims to bring you into a calm, meditative state, where your heart rate settles and you feel safe and at peace. For a while, life's problems stay outside the room.</p>
         <br>
         <button class="btn-primary" onclick="navigate('about')">My Full Story</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- GALLERY -->
-  <section style="background: var(--grey-mid); padding-top: 5rem;">
-    <div class="section-header">
-      <span class="section-eyebrow">A Glimpse of the Work</span>
-      <h2 class="section-title">Every tie is <em>new</em></h2>
-      <div class="section-rule"></div>
-    </div>
-    <div class="gallery-grid">
-      <div class="g-item">
-        <img src="https://static.wixstatic.com/media/e836d2_086f58a0cb1344d0b4e80de4e6d49518~mv2.jpg/v1/fill/w_980,h_1526,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_20180731_122126.jpg" alt="Rope Art" loading="lazy">
-      </div>
-      <div class="g-item">
-        <img src="https://static.wixstatic.com/media/7c5c84_60dbe7de0b9d43b9b7c9bdf47bbb3903~mv2.jpeg/v1/fill/w_480,h_480,q_90,enc_avif,quality_auto/7c5c84_60dbe7de0b9d43b9b7c9bdf47bbb3903~mv2.jpeg" alt="Rope Art" loading="lazy">
-      </div>
-      <div class="g-item">
-        <img src="https://static.wixstatic.com/media/7c5c84_aa9d2443708c466b91b24d6160cb7908~mv2.jpeg/v1/fill/w_480,h_480,q_90,enc_avif,quality_auto/7c5c84_aa9d2443708c466b91b24d6160cb7908~mv2.jpeg" alt="Rope Art" loading="lazy">
-      </div>
-      <div class="g-item">
-        <img src="https://static.wixstatic.com/media/7c5c84_af7300358aa6436fb656e0c26bf2ca8b~mv2.jpeg/v1/fill/w_480,h_480,q_90,enc_avif,quality_auto/7c5c84_af7300358aa6436fb656e0c26bf2ca8b~mv2.jpeg" alt="Rope Art" loading="lazy">
-      </div>
-      <div class="g-item">
-        <img src="https://static.wixstatic.com/media/7c5c84_881c5af0853048eabb005655f99f0139~mv2.jpeg/v1/fill/w_480,h_480,q_90,enc_avif,quality_auto/7c5c84_881c5af0853048eabb005655f99f0139~mv2.jpeg" alt="Rope Art" loading="lazy">
       </div>
     </div>
   </section>
@@ -1428,22 +1415,15 @@
   <section>
     <div class="section-header">
       <span class="section-eyebrow">What I Offer</span>
-      <h2 class="section-title">Five ways to <em>experience</em> the rope</h2>
+      <h2 class="section-title" style="max-width: 900px; margin: 0 auto;">A unique way to experience the art of touch, combined with a <em>freestyle form of rope art</em>.</h2>
       <div class="section-rule"></div>
     </div>
     <div class="services-preview">
       <div class="service-card" onclick="navigate('services','just-ropes')">
-        <img src="https://static.wixstatic.com/media/7c5c84_20bd1a64fa134e30a9b49b31406998f6~mv2.jpg/v1/fill/w_929,h_889,al_c,q_85,enc_avif,quality_auto/7c5c84_20bd1a64fa134e30a9b49b31406998f6~mv2.jpg" alt="Just Rope Art" loading="lazy">
+        <img src="images/rope-hero.jpg" alt="Just Rope Art" loading="lazy">
         <div class="service-card-content">
           <div class="service-card-title">Just Rope Art</div>
           <div class="service-card-desc">The Core Experience</div>
-        </div>
-      </div>
-      <div class="service-card" onclick="navigate('services','therapy')">
-        <img src="https://static.wixstatic.com/media/7c5c84_e788efdd6eb44264802266bf47b5b255~mv2.jpg/v1/fill/w_980,h_980,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/positive_thinking_bricks_50q_50r_wm_edited.jpg" alt="Therapy" loading="lazy">
-        <div class="service-card-content">
-          <div class="service-card-title">Therapy</div>
-          <div class="service-card-desc">Healing Through Rope</div>
         </div>
       </div>
       <div class="service-card" onclick="navigate('services','projects')">
@@ -1451,13 +1431,6 @@
         <div class="service-card-content">
           <div class="service-card-title">Projects & Adventures</div>
           <div class="service-card-desc">Bespoke Collaborations</div>
-        </div>
-      </div>
-      <div class="service-card" onclick="navigate('services','events')">
-        <img src="https://static.wixstatic.com/media/7c5c84_1e94541799e3400688b634d10656dabb~mv2.jpg/v1/fill/w_980,h_1192,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20190627_100506_crop_portrait_compress.jpg" alt="Events" loading="lazy">
-        <div class="service-card-content">
-          <div class="service-card-title">Events & Performances</div>
-          <div class="service-card-desc">Live Rope Art</div>
         </div>
       </div>
       <div class="service-card" onclick="navigate('services','furniture')">
@@ -1471,11 +1444,14 @@
   </section>
 
   <!-- CTA STRIP -->
-  <section style="background: var(--rope-dark); text-align: center; padding: 5rem 3rem;">
-    <span class="section-eyebrow">Ready to Experience Something Different?</span>
-    <h2 style="font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 300; margin: 1rem 0 2rem;">Your escape from the everyday<br><em>starts with a conversation.</em></h2>
+  <section style="background: var(--rope-dark); text-align: center; padding: 5rem 2rem;">
+    <h2 style="font-family: 'Cormorant Garamond', serif; font-size: clamp(1.5rem, 3vw, 2.4rem); font-weight: 300; line-height: 1.4; max-width: 900px; margin: 0 auto 2rem;">Life is a constant flow of experiences. <em>It would be awesome to meet you on your journey, allowing me the honour of painting my ropes upon you, practically or sensually, twisting, gliding through, over, under, round and round..</em></h2>
+    <div class="cta-lines" style="margin-bottom: 2.5rem;">
+      <div>Escape the everyday</div>
+      <div>Relaxation and ropes</div>
+      <div>Treat yourself</div>
+    </div>
     <button class="btn-primary" onclick="navigate('contact')">Get in Touch</button>
-    <button class="btn-outline" onclick="navigate('faq')">Read the FAQ First</button>
   </section>
 </div>
 
@@ -1491,8 +1467,7 @@
 
   <div class="about-content">
     <h2>The Journey to Calm</h2>
-    <p>My sessions aim to accompany you into a meditative state of calmness. With every brush of rope on your skin, with every touch, word and movement, I guide you into a deeper state of calmness, where your heart rate slows and you can feel fully safe and at peace.</p>
-    <p>Ultimately, I want you to get to a point where you don't feel anything at all and you find yourself in a permanent suspension between life's problems and deep meditation.</p>
+    <p>Each session aims to bring you into a calm, meditative state, where your heart rate settles and you feel safe and at peace. For a while, life's problems stay outside the room.</p>
     <p>People have started to call me a "time vortex" because time moves at a different speed around me until, eventually, it completely evaporates and you feel free and safe to let go.</p>
 
     <div class="rope-divider"></div>
@@ -1500,21 +1475,16 @@
     <div class="adhd-banner">
       <h3>Therapeutic Hyperfocus</h3>
       <p>Rope is not only therapeutic for the person being tied, but it is extremely therapeutic for me: as someone with ADHD, my head is constantly racing, all day. When I am tying someone up, my head slows down, my brain enters a state of calm and it shows me that I am able to focus on just one thing: the care of the person or sculpture in front of me. This is one of the many reasons that make my connection with you with my ropes so unique: I need to connect with you so I can stay fully focused on you and get my undivided attention throughout the session (ever heard of ADHD hyperfocus?)</p>
-      <p>With me, every project, event, therapy, sculpture and tie is new, a new experience over and over again, where I get to fully express my creativity whilst guiding you through your own journey of self-discovery.</p>
+      <p>With me, every project, event, sculpture and tie is new, a new experience over and over again, where I get to fully express my creativity whilst guiding you through your own journey of self-discovery.</p>
     </div>
 
-    <div class="about-split">
+    <div class="about-split" style="grid-template-columns: 1fr; max-width: 800px;">
       <div>
-        <h2>Hi! I'm Nick</h2>
-        <p>Painting with ropes and practicing the "Art of Touch" since mid 2007.</p>
-        <p>My practice focuses on connection: ropes are my vehicle to connect our energy using sensual touch, which are the medium to communicate at a deeper more meaningful level.</p>
+        <h2>Hi! I'm Nicholas</h2>
+        <p>Painting with ropes and practising the "Art of Touch" since May 2007.</p>
+        <p>My practice is about connection. Rope is the medium I use to communicate through touch, at a deeper and more meaningful level.</p>
         <p>I am self-taught in Rope art, taking cues and inspiration from traditional Japanese Rope Bondage methods and techniques. I focus, however, on a more freestyle approach that maximises the art of touch and sensuality. As such, I don't focus on the rigid knots, ties and suspension methods of the traditional forms — I find these can limit the expression and feelings of touch within a session.</p>
         <p>So you will not get a traditional shibari-type session from me, but you will experience a world of sensuality and euphoria that will leave you wanting more.</p>
-        <br>
-        <button class="btn-primary" onclick="navigate('contact')">Book a Session</button>
-      </div>
-      <div>
-        <img src="https://static.wixstatic.com/media/e836d2_939ff8870821440c9ec92f7a86624d27~mv2.jpeg/v1/fill/w_980,h_1307,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_20190427_233633-01%20(Large).jpeg" alt="Nick Pearson" loading="lazy">
       </div>
     </div>
   </div>
@@ -1531,9 +1501,7 @@
   <div class="services-nav">
     <button class="active" onclick="showService('all', this)">Overview</button>
     <button onclick="showService('just-ropes', this)">Just Ropes</button>
-    <button onclick="showService('therapy', this)">Therapy</button>
     <button onclick="showService('projects', this)">Projects & Adventures</button>
-    <button onclick="showService('events', this)">Events & Performances</button>
     <button onclick="showService('furniture', this)">Furniture & Sculptures</button>
   </div>
 
@@ -1541,22 +1509,14 @@
   <div id="svc-all" class="service-full active" style="max-width: 100%; padding: 4rem 3rem;">
     <div class="services-preview">
       <div class="service-card" onclick="showService('just-ropes', document.querySelector('.services-nav button:nth-child(2)'))">
-        <img src="https://static.wixstatic.com/media/7c5c84_20bd1a64fa134e30a9b49b31406998f6~mv2.jpg/v1/fill/w_929,h_889,al_c,q_85,enc_avif,quality_auto/7c5c84_20bd1a64fa134e30a9b49b31406998f6~mv2.jpg" alt="Just Rope Art" loading="lazy">
+        <img src="images/rope-hero.jpg" alt="Just Rope Art" loading="lazy">
         <div class="service-card-content"><div class="service-card-title">Just Rope Art</div><div class="service-card-desc">The Core Experience</div></div>
       </div>
-      <div class="service-card" onclick="showService('therapy', document.querySelector('.services-nav button:nth-child(3)'))">
-        <img src="https://static.wixstatic.com/media/7c5c84_e788efdd6eb44264802266bf47b5b255~mv2.jpg/v1/fill/w_980,h_980,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/positive_thinking_bricks_50q_50r_wm_edited.jpg" alt="Therapy" loading="lazy">
-        <div class="service-card-content"><div class="service-card-title">Therapy</div><div class="service-card-desc">Healing Through Rope</div></div>
-      </div>
-      <div class="service-card" onclick="showService('projects', document.querySelector('.services-nav button:nth-child(4)'))">
+      <div class="service-card" onclick="showService('projects', document.querySelector('.services-nav button:nth-child(3)'))">
         <img src="https://static.wixstatic.com/media/7c5c84_f75ac14a06c74e8cb87375fbc32414ee~mv2.jpg/v1/fill/w_705,h_954,al_c,q_85,enc_avif,quality_auto/20210605_152957_resize_crop_compress.jpg" alt="Projects" loading="lazy">
         <div class="service-card-content"><div class="service-card-title">Projects & Adventures</div><div class="service-card-desc">Bespoke Collaborations</div></div>
       </div>
-      <div class="service-card" onclick="showService('events', document.querySelector('.services-nav button:nth-child(5)'))">
-        <img src="https://static.wixstatic.com/media/7c5c84_1e94541799e3400688b634d10656dabb~mv2.jpg/v1/fill/w_980,h_1192,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20190627_100506_crop_portrait_compress.jpg" alt="Events" loading="lazy">
-        <div class="service-card-content"><div class="service-card-title">Events & Performances</div><div class="service-card-desc">Live Rope Art</div></div>
-      </div>
-      <div class="service-card" onclick="showService('furniture', document.querySelector('.services-nav button:nth-child(6)'))">
+      <div class="service-card" onclick="showService('furniture', document.querySelector('.services-nav button:nth-child(4)'))">
         <img src="https://static.wixstatic.com/media/7c5c84_228b28510b4b400a879cd8defc56890b~mv2.jpg/v1/fill/w_671,h_1087,al_c,q_85,enc_avif,quality_auto/IMAG5040_resize_crop_compress.jpg" alt="Furniture" loading="lazy">
         <div class="service-card-content"><div class="service-card-title">Furniture & Sculptures</div><div class="service-card-desc">Rope as Object</div></div>
       </div>
@@ -1565,7 +1525,7 @@
 
   <!-- JUST ROPES -->
   <div id="svc-just-ropes" class="service-full">
-    <img class="service-hero-img" src="https://static.wixstatic.com/media/7c5c84_20bd1a64fa134e30a9b49b31406998f6~mv2.jpg/v1/fill/w_929,h_889,al_c,q_85,enc_avif,quality_auto/7c5c84_20bd1a64fa134e30a9b49b31406998f6~mv2.jpg" alt="Just Rope Art">
+    <img class="service-hero-img" src="images/rope-hero.jpg" alt="Just Rope Art">
     <h1>Just Rope Art</h1>
     <p>Introducing you to Freestyle Rope Art and The Art of Touch</p>
     <p>Creating beautiful, colourful, living artwork, using a sensual and holistic approach that combines music, lighting, scents and non-intimate touch to create a truly unique feeling of peace</p>
@@ -1573,19 +1533,7 @@
     <p>Rope artwork can be created anywhere, from my own studio, to your home, to outdoors in the breeze and sunshine</p>
     <p>Couples are welcomed — whether you would like to be tied together, or if one of you would prefer to watch, rope art creates an intimate experience together, to embrace and enhance your connection</p>
     <br>
-    <button class="btn-primary" onclick="navigate('contact')">Book This Experience</button>
-  </div>
-
-  <!-- THERAPY -->
-  <div id="svc-therapy" class="service-full">
-    <img class="service-hero-img" src="https://static.wixstatic.com/media/7c5c84_e788efdd6eb44264802266bf47b5b255~mv2.jpg/v1/fill/w_980,h_980,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/positive_thinking_bricks_50q_50r_wm_edited.jpg" alt="Rope Therapy">
-    <h1>Therapy</h1>
-    <p>Rope as therapy goes beyond aesthetics. It is about arriving at stillness — a place where the weight of the world is held by something other than you for a while.</p>
-    <p>This includes Unconventional Brick Therapy — a complementary modality that works alongside rope to help ground the mind and body. Every session is tailored to your individual needs, pace, and emotional landscape.</p>
-    <p>For those navigating stress, anxiety, sensory needs, or simply seeking a structured escape from the pace of daily life — this space is for you. Everything discussed and experienced in session is held in complete confidence.</p>
-    <p>Please mention any health conditions, medications, or emotional context during our initial consultation so I can tailor the session appropriately for your safety and benefit.</p>
-    <br>
-    <button class="btn-primary" onclick="navigate('contact')">Start a Conversation</button>
+    <button class="btn-primary" onclick="navigate('contact')">Get in Touch</button>
   </div>
 
   <!-- PROJECTS & ADVENTURES -->
@@ -1597,18 +1545,6 @@
     <p>If you have an idea — however unconventional — let's talk about it. The most memorable sessions are always the ones nobody planned entirely.</p>
     <br>
     <button class="btn-primary" onclick="navigate('contact')">Propose a Project</button>
-  </div>
-
-  <!-- EVENTS & PERFORMANCES -->
-  <div id="svc-events" class="service-full">
-    <img class="service-hero-img" src="https://static.wixstatic.com/media/7c5c84_1e94541799e3400688b634d10656dabb~mv2.jpg/v1/fill/w_980,h_1192,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20190627_100506_crop_portrait_compress.jpg" alt="Events and Performances">
-    <h1>Events & Performances</h1>
-    <p>Live rope art performance at private events, parties, exhibitions, and club nights. This is where the practice becomes spectacle — where the act of tying becomes something audiences can witness and feel.</p>
-    <p>Performances can be tailored to your event's theme, audience, and atmosphere. I bring the ropes, the creativity, the safety, and the presence. You provide the space and the people.</p>
-    <p>I much prefer to perform and make people feel safe in rope as an escape from their daily life problems. This is where my love truly lives.</p>
-    <p>To ensure the session is appropriately planned for the right number of people attending, please get in touch during our initial consultation so the event can be organised in a way that allows everyone to enjoy it.</p>
-    <br>
-    <button class="btn-primary" onclick="navigate('contact')">Enquire About Events</button>
   </div>
 
   <!-- FURNITURE & SCULPTURES -->
@@ -1669,7 +1605,7 @@
         <span class="faq-icon">+</span>
       </button>
       <div class="faq-answer">
-        <div class="faq-answer-inner">The average sessions can last between 2 to 3 hours once you arrive, please do ensure that you plan enough time to enjoy the session without any need to rush, and to clean up, get dressed at the end. While this is an average amount of time, sessions can be longer per request, or should the unexpected happen, again, depending on your needs during the day, for travel or other issues, please do plan carefully.</div>
+        <div class="faq-answer-inner">Sessions usually last 2 to 3 hours from arrival, and can run longer by request. Please allow enough time that nothing feels rushed, including a debrief at the end before you head home. Take your time, plan your journey, and travel safely to and from here.</div>
       </div>
     </div>
 
@@ -1679,7 +1615,7 @@
         <span class="faq-icon">+</span>
       </button>
       <div class="faq-answer">
-        <div class="faq-answer-inner">To ensure everyone's dignity and privacy, the preferred solution is that all photos are taken by myself with my camera and video equipment. This can ensure that everyone can have faces hidden or obscured, or any identifying marks covered or not recorded if required. I have masks and can place equipment over tattoos (as an example).<br><br>I would strongly discourage the use of personal devices to take photos or video during a session, as when using these, the results could be suboptimal; however, during sessions with more than 1 person, I would happily encourage the other parties to take pictures with my equipment once set up.<br><br>At the end of a session, the unedited versions of pictures will be provided to you so you can have them edited yourself if required.</div>
+        <div class="faq-answer-inner">To protect everyone's privacy, I take all photos myself on my own equipment, so faces and identifying marks such as tattoos can be left out. Please keep personal phones and cameras away during a session. In group sessions, others are welcome to take photos on my equipment once it's set up. At the end, you get the unedited photos so you can edit them yourself if you wish.</div>
       </div>
     </div>
 
@@ -1728,7 +1664,7 @@
       <!-- Formspree success message — shown automatically by the library -->
       <div data-fs-success style="display:none" class="form-success">
         <h3>Thank you.</h3>
-        <p>Your message has been sent. Nick will be in touch within 48 hours to arrange an initial consultation.</p>
+        <p>Your message has been sent. Nicholas will be in touch within 48 hours to arrange an initial consultation.</p>
       </div>
 
       <!-- Formspree top-level error (e.g. network failure) -->
@@ -1765,9 +1701,7 @@
           <select id="fra-service" name="service" data-fs-field>
             <option value="">Select a service...</option>
             <option>Just Rope Art</option>
-            <option>Therapy</option>
             <option>Couples / Collaborative</option>
-            <option>Events &amp; Performances</option>
             <option>Projects &amp; Adventures</option>
             <option>Furniture &amp; Sculptures</option>
             <option>General Enquiry</option>
@@ -1792,7 +1726,7 @@
         </div>
         <div class="form-checkbox">
           <input type="checkbox" id="fconsent3">
-          <label for="fconsent3">I consent to Nick Pearson contacting me via the details I have provided in response to this enquiry.</label>
+          <label for="fconsent3">I consent to Nicholas Pearson contacting me via the details I have provided in response to this enquiry.</label>
         </div>
 
         <br>
@@ -1811,7 +1745,7 @@
   <div class="footer-grid">
     <div class="footer-brand">
       <h3 style="color: var(--rope-amber);">FREESTYLE<br>ROPE ART</h3>
-      <p>Contemporary rope art, therapy, performance and sculpture by Nick Pearson. Based in Newbury, Berkshire. Practice since 2007.</p>
+      <p>Contemporary rope art, performance and sculpture by Nicholas Pearson. Based in Newbury, Berkshire. Practice since 2007.</p>
     </div>
     <div class="footer-col">
       <h4>Navigate</h4>
@@ -1827,9 +1761,7 @@
       <h4>Services</h4>
       <ul>
         <li><a onclick="navigate('services','just-ropes')">Just Rope Art</a></li>
-        <li><a onclick="navigate('services','therapy')">Therapy</a></li>
         <li><a onclick="navigate('services','projects')">Projects & Adventures</a></li>
-        <li><a onclick="navigate('services','events')">Events & Performances</a></li>
         <li><a onclick="navigate('services','furniture')">Furniture & Sculptures</a></li>
       </ul>
     </div>
@@ -1841,7 +1773,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2025 FreestyleRopeArt.com — Nick Pearson. All rights reserved.</span>
+    <span>© <span class="this-year">2026</span> FreestyleRopeArt.com, Nicholas Pearson. All rights reserved.</span>
     <div class="footer-bottom-right">
       <a onclick="openModal('consent-safety')">Safety Policy</a>
       <a onclick="openModal('consent-photos')">Photography Policy</a>
@@ -1891,8 +1823,7 @@
       btn.classList.add('active');
     } else {
       const map = {
-        'all': 0, 'just-ropes': 1,
-        'therapy': 2, 'projects': 3, 'events': 4, 'furniture': 5
+        'all': 0, 'just-ropes': 1, 'projects': 2, 'furniture': 3
       };
       const btns = document.querySelectorAll('.services-nav button');
       if (btns[map[id] || 0]) btns[map[id] || 0].classList.add('active');
@@ -1940,26 +1871,9 @@
 
   // ─── MODAL SYSTEM ───
   const modalContents = {
-    'consent-health': `
-      <h2>Health & Medications Consent</h2>
-      <p>Before your session, please make me aware of any conditions or medications that may have an impact on your experience. This is for your safety and is treated with complete confidence.</p>
-      <h3>This is especially important if:</h3>
-      <ul>
-        <li>Anything you take impacts your blood pressure</li>
-        <li>You have mobility issues or joint conditions</li>
-        <li>You have circulatory conditions</li>
-        <li>You are pregnant or may be pregnant</li>
-        <li>You have skin conditions sensitive to rope or touch</li>
-        <li>You have any neurological conditions that affect sensation</li>
-      </ul>
-      <p>Nothing you share will affect my willingness to work with you — it simply allows me to tailor the session to keep you safe and comfortable. All information is held in strictest confidence and never shared with any third party.</p>
-    `,
     'consent-photos': `
       <h2>Photography Policy</h2>
-      <p>To ensure everyone's dignity and privacy, the preferred solution is that all photos are taken by myself with my camera and video equipment.</p>
-      <p>This ensures that everyone can have faces hidden or obscured, or any identifying marks covered or not recorded if required. I have masks and can place equipment over tattoos (as an example).</p>
-      <p>I would strongly discourage the use of personal devices to take photos or video during a session, as when using these, the results could be suboptimal; however, during sessions with more than 1 person, I would happily encourage the other parties to take pictures with my equipment once set up.</p>
-      <p>At the end of a session, the unedited versions of pictures will be provided to you so you can have them edited yourself if required.</p>
+      <p>To protect everyone's privacy, I take all photos myself on my own equipment, so faces and identifying marks such as tattoos can be left out. Please keep personal phones and cameras away during a session. In group sessions, others are welcome to take photos on my equipment once it's set up. At the end, you get the unedited photos so you can edit them yourself if you wish.</p>
       <p>No images will ever be shared publicly without your explicit written consent. You retain full ownership of your images.</p>
     `,
     'consent-safety': `
@@ -1980,21 +1894,6 @@
       <h3>Your Personal Safety</h3>
       <p>Please also practise good personal safety rules: ensure others know what you are doing, where you are going and your plans for travelling back safely. I would encourage everyone to do so in all situations as a basic measure.</p>
     `,
-    'consent-session': `
-      <h2>What to Expect in a Session</h2>
-      <h3>Before the Session</h3>
-      <p>We will have an initial consultation — either by phone, video call, or message — to discuss what you are looking for, any health information, and to make sure we are both comfortable proceeding. Nothing is ever confirmed until this has happened.</p>
-      <h3>On the Day</h3>
-      <p>Sessions typically last between 2 and 3 hours. Please plan enough time to enjoy the session without needing to rush, and allow additional time to clean up and get dressed at the end.</p>
-      <h3>Clothing</h3>
-      <p>Wear something comfortable and loose for travel. During the session, choose clothing you're comfortable in that allows you to feel the rope against your skin.</p>
-      <h3>Atmosphere</h3>
-      <p>Music, lighting and scents are used to create a calm, immersive environment. You are welcome to bring your own playlist or requests.</p>
-      <h3>Your Right to Stop</h3>
-      <p>At any point, for any reason, you can slow down, pause, or stop entirely. No explanation needed. Your comfort is always the priority.</p>
-      <h3>After the Session</h3>
-      <p>There is always time for aftercare — to decompress, get dressed, and reorient before you leave. Please do not plan to rush off immediately after a session.</p>
-    `
   };
 
   function openModal(id) {
@@ -2058,5 +1957,14 @@
 </script>
 <!-- Formspree Ajax library — handles submission, error display, success state -->
 <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+<script>
+  // Years of practice since May 2007, and the footer year. Both update themselves.
+  (function () {
+    var now = new Date();
+    var years = now.getFullYear() - 2007 - (now.getMonth() < 4 ? 1 : 0); // month 4 = May
+    document.querySelectorAll('.years-since-2007').forEach(function (el) { el.textContent = years; });
+    document.querySelectorAll('.this-year').forEach(function (el) { el.textContent = now.getFullYear(); });
+  })();
+</script>
 </body>
 </html>
