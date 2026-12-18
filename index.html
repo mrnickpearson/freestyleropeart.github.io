@@ -184,6 +184,7 @@
   .hero {
     position: relative;
     height: 100vh;
+    max-height: 760px; /* stops a tall empty gap above the text on tall screens (18 Dec 2026) */
     overflow: hidden;
     display: flex;
     align-items: flex-end;
@@ -1378,7 +1379,6 @@
       </h1>
       <div class="hero-tagline">
         Freestyle Rope Art
-        <span>Presence · Calm · Transformation</span>
       </div>
       <button class="btn-primary" onclick="navigate('about')">Discover More</button>
     </div>
@@ -1460,12 +1460,21 @@
   <div class="about-hero">
     <div class="about-hero-bg"></div>
     <div class="about-hero-overlay"></div>
-    <div class="about-hero-text">
-      <h1>..this is an Ai podcast, generated from over a decade of the wonderful humans I have met & tied within my rope art..</h1>
-    </div>
   </div>
 
   <div class="about-content">
+    <div class="about-split" style="grid-template-columns: 1fr; max-width: 800px;">
+      <div>
+        <h2>Hi! I'm Nicholas</h2>
+        <p>Painting with ropes and practising the "Art of Touch" since May 2007.</p>
+        <p>My practice is about connection. Rope is the medium I use to communicate through touch, at a deeper and more meaningful level.</p>
+        <p>I am self-taught in Rope art, taking cues and inspiration from traditional Japanese Rope Bondage methods and techniques. I focus, however, on a more freestyle approach that maximises the art of touch and sensuality. As such, I don't focus on the rigid knots, ties and suspension methods of the traditional forms — I find these can limit the expression and feelings of touch within a session.</p>
+        <p>So you will not get a traditional shibari-type session from me, but you will experience a world of sensuality and euphoria that will leave you wanting more.</p>
+      </div>
+    </div>
+
+    <div class="rope-divider"></div>
+
     <h2>The Journey to Calm</h2>
     <p>Each session aims to bring you into a calm, meditative state, where your heart rate settles and you feel safe and at peace. For a while, life's problems stay outside the room.</p>
     <p>People have started to call me a "time vortex" because time moves at a different speed around me until, eventually, it completely evaporates and you feel free and safe to let go.</p>
@@ -1478,15 +1487,6 @@
       <p>With me, every project, event, sculpture and tie is new, a new experience over and over again, where I get to fully express my creativity whilst guiding you through your own journey of self-discovery.</p>
     </div>
 
-    <div class="about-split" style="grid-template-columns: 1fr; max-width: 800px;">
-      <div>
-        <h2>Hi! I'm Nicholas</h2>
-        <p>Painting with ropes and practising the "Art of Touch" since May 2007.</p>
-        <p>My practice is about connection. Rope is the medium I use to communicate through touch, at a deeper and more meaningful level.</p>
-        <p>I am self-taught in Rope art, taking cues and inspiration from traditional Japanese Rope Bondage methods and techniques. I focus, however, on a more freestyle approach that maximises the art of touch and sensuality. As such, I don't focus on the rigid knots, ties and suspension methods of the traditional forms — I find these can limit the expression and feelings of touch within a session.</p>
-        <p>So you will not get a traditional shibari-type session from me, but you will experience a world of sensuality and euphoria that will leave you wanting more.</p>
-      </div>
-    </div>
   </div>
 </div>
 
@@ -1701,7 +1701,6 @@
           <select id="fra-service" name="service" data-fs-field>
             <option value="">Select a service...</option>
             <option>Just Rope Art</option>
-            <option>Couples / Collaborative</option>
             <option>Projects &amp; Adventures</option>
             <option>Furniture &amp; Sculptures</option>
             <option>General Enquiry</option>
@@ -1744,8 +1743,8 @@
 <footer id="siteFooter">
   <div class="footer-grid">
     <div class="footer-brand">
-      <h3 style="color: var(--rope-amber);">FREESTYLE<br>ROPE ART</h3>
-      <p>Contemporary rope art, performance and sculpture by Nicholas Pearson. Based in Newbury, Berkshire. Practice since 2007.</p>
+      <h3 style="color: var(--rope-amber); cursor: pointer;" onclick="navigate('home')">FREESTYLE<br>ROPE ART</h3>
+      <p>Contemporary rope art, performance and sculpture by <a href="https://mrnickpearson.com" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Nicholas Pearson</a>. Based in Newbury, Berkshire. Practice since 2007.</p>
     </div>
     <div class="footer-col">
       <h4>Navigate</h4>
@@ -1773,7 +1772,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© <span class="this-year">2026</span> FreestyleRopeArt.com, Nicholas Pearson. All rights reserved.</span>
+    <span>© <span class="this-year">2026</span> <a href="https://freestyleropeart.com" style="color: inherit; text-decoration: underline;">FreestyleRopeArt.com</a>, <a href="https://mrnickpearson.com" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Nicholas Pearson</a>. All rights reserved.</span>
     <div class="footer-bottom-right">
       <a onclick="openModal('consent-safety')">Safety Policy</a>
       <a onclick="openModal('consent-photos')">Photography Policy</a>
